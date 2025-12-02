@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\registro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\registro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|c:\\users\\kurikoko\\source\\repos\\tpfinal-herrera\\tpfinal-herrera\\registro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{84E4923A-A38D-4136-8E27-1B88F363C0C8}|TPFinal-Herrera\\TPFinal-Herrera.vbproj|solutionrelative:tpfinal-herrera\\registro.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "registro.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\registro.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\registro.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\registro.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\registro.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-02T01:22:58.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "registro.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\registro.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\registro.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\registro.vb [Dise\u00F1o]",
+              "RelativeToolTip": "TPFinal-Herrera\\registro.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-02T01:22:51.856Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Form1.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\Form1.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Form1.vb",
+              "RelativeToolTip": "TPFinal-Herrera\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-02T01:09:59.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Form1.vb",
+              "RelativeDocumentMoniker": "TPFinal-Herrera\\Form1.vb",
+              "ToolTip": "C:\\Users\\Kurikoko\\source\\repos\\TPFinal-Herrera\\TPFinal-Herrera\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "TPFinal-Herrera\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-02T01:09:56.33Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
